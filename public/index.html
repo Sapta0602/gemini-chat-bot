@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="theme-color" content="#0d6efd"/>
+  <title>Gemini AI Chatbot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  
+</head>
+<body>
+  <div class="app">
+    <div class="container">
+      <header class="app-header">
+        <div class="app-title">
+          <span class="logo">✦</span>
+          <h1>Gemini AI Chatbot</h1>
+        </div>
+      </header>
+
+      <main class="app-main">
+        <div id="chat-box" class="chat-box" aria-live="polite" aria-atomic="false"></div>
+      </main>
+
+      <form id="chat-form" class="chat-input">
+        <input type="text" id="user-input" placeholder="Type your message..." autocomplete="off" aria-label="Message" required />
+        <button type="submit" title="Send message">Send</button>
+      </form>
+
+      <footer class="app-footer">
+        <small>Powered by Google Gemini</small>
+      </footer>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
